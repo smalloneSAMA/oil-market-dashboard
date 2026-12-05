@@ -16,10 +16,10 @@
     "label": "Backwardation",
     "source": "futures",
     "m1_m2_spread": 1.1,
-    "m1_m6_spread": 5.72,
-    "curve_front": 83.06,
-    "curve_back": 71.57,
-    "n_contracts": 12
+    "m1_m6_spread": 6.7,
+    "curve_front": 83.15,
+    "curve_back": 71.8,
+    "n_contracts": 11
   },
   "demand": {
     "name": "需求强度",
@@ -125,7 +125,7 @@
     "spr_low": true,
     "spr_4w_change": -14680.0,
     "spr_trend": "releasing",
-    "current_wti": 83.06,
+    "current_wti": 83.15,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 69.0,
