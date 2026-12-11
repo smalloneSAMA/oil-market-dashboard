@@ -20367,6 +20367,14 @@
     {
       "date": "2026-12-09",
       "value": 82.12
+    },
+    {
+      "date": "2026-12-10",
+      "value": 81.91
+    },
+    {
+      "date": "2026-12-11",
+      "value": 79.13
     }
   ],
   "brent": [
@@ -40737,6 +40745,14 @@
     {
       "date": "2026-12-09",
       "value": 87.93
+    },
+    {
+      "date": "2026-12-10",
+      "value": 90.18
+    },
+    {
+      "date": "2026-12-11",
+      "value": 87.2
     }
   ],
   "spread": [
@@ -60811,7 +60827,15 @@
     {
       "date": "2026-12-09",
       "value": -5.81
+    },
+    {
+      "date": "2026-12-10",
+      "value": -8.27
+    },
+    {
+      "date": "2026-12-11",
+      "value": -8.07
     }
   ],
-  "_source_note": "FRED + EIA + Yahoo Finance realtime. Last realtime merge: 2026-12-10T04:59:14"
+  "_source_note": "FRED + EIA + Yahoo Finance realtime. Last realtime merge: 2026-12-11T07:03:17"
 }
