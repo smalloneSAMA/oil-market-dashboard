@@ -34,9 +34,9 @@
         "total_put_oi": 9670,
         "max_call_oi_strike": 148.0,
         "max_put_oi_strike": 126.0,
-        "avg_iv_calls": 0.6894,
-        "avg_iv_puts": 0.826,
-        "iv_skew": 0.1366
+        "avg_iv_calls": 0.7938,
+        "avg_iv_puts": 0.9323,
+        "iv_skew": 0.1384
       },
       {
         "ticker": "USO",
@@ -49,9 +49,9 @@
         "total_put_oi": 114546,
         "max_call_oi_strike": 145.0,
         "max_put_oi_strike": 100.0,
-        "avg_iv_calls": 1.7573,
-        "avg_iv_puts": 1.7163,
-        "iv_skew": -0.0409
+        "avg_iv_calls": 1.9243,
+        "avg_iv_puts": 1.8774,
+        "iv_skew": -0.0469
       },
       {
         "ticker": "USO",
@@ -64,9 +64,9 @@
         "total_put_oi": 69,
         "max_call_oi_strike": 144.0,
         "max_put_oi_strike": 136.0,
-        "avg_iv_calls": 0.4354,
-        "avg_iv_puts": 0.4073,
-        "iv_skew": -0.028
+        "avg_iv_calls": 0.4538,
+        "avg_iv_puts": 0.4272,
+        "iv_skew": -0.0265
       },
       {
         "ticker": "USO",
@@ -79,9 +79,9 @@
         "total_put_oi": 3941,
         "max_call_oi_strike": 143.5,
         "max_put_oi_strike": 136.0,
-        "avg_iv_calls": 0.5338,
-        "avg_iv_puts": 0.6391,
-        "iv_skew": 0.1053
+        "avg_iv_calls": 0.5564,
+        "avg_iv_puts": 0.6676,
+        "iv_skew": 0.1112
       },
       {
         "ticker": "XLE",
@@ -94,9 +94,9 @@
         "total_put_oi": 1002,
         "max_call_oi_strike": 63.0,
         "max_put_oi_strike": 60.0,
-        "avg_iv_calls": 1.5124,
-        "avg_iv_puts": 0.7497,
-        "iv_skew": -0.7627
+        "avg_iv_calls": 2.1293,
+        "avg_iv_puts": 0.9764,
+        "iv_skew": -1.1528
       },
       {
         "ticker": "XLE",
@@ -109,9 +109,9 @@
         "total_put_oi": 231,
         "max_call_oi_strike": 63.0,
         "max_put_oi_strike": 58.0,
-        "avg_iv_calls": 0.7797,
-        "avg_iv_puts": 0.6843,
-        "iv_skew": -0.0953
+        "avg_iv_calls": 0.8912,
+        "avg_iv_puts": 0.7904,
+        "iv_skew": -0.1008
       },
       {
         "ticker": "XLE",
@@ -124,9 +124,9 @@
         "total_put_oi": 717274,
         "max_call_oi_strike": 65.0,
         "max_put_oi_strike": 60.0,
-        "avg_iv_calls": 1.5743,
-        "avg_iv_puts": 0.7978,
-        "iv_skew": -0.7765
+        "avg_iv_calls": 1.7113,
+        "avg_iv_puts": 0.8682,
+        "iv_skew": -0.8431
       },
       {
         "ticker": "XLE",
@@ -139,9 +139,9 @@
         "total_put_oi": 4,
         "max_call_oi_strike": 67.0,
         "max_put_oi_strike": 61.0,
-        "avg_iv_calls": 0.7812,
-        "avg_iv_puts": 0.6242,
-        "iv_skew": -0.1569
+        "avg_iv_calls": 0.8286,
+        "avg_iv_puts": 0.662,
+        "iv_skew": -0.1666
       }
     ],
     "aggregate": {
@@ -157,7 +157,7 @@
       "volume_note": "P/C(vol)=1.06 中性",
       "oi_signal": "bearish",
       "skew_signal": "put_premium",
-      "skew_note": "Put IV 显著高于 Call IV (skew=0.137) → 市场在积极买入下行保护",
+      "skew_note": "Put IV 显著高于 Call IV (skew=0.138) → 市场在积极买入下行保护",
       "key_put_support": 136.0,
       "key_call_resistance": 63.0
     }
@@ -171,5 +171,5 @@
     "vol_of_vol_5d": 6.3,
     "regime": "panic"
   },
-  "updated": "2026-12-13T05:34:04Z"
+  "updated": "2026-12-14T04:56:00Z"
 }
