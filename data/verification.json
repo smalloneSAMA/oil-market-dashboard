@@ -110,8 +110,8 @@
       "origin": "CFTC Disaggregated",
       "evidence_tier": "A",
       "frequency": "周频（周五发布，截至周二）",
-      "latest": "2026-12-08",
-      "lag_days": 8,
+      "latest": "2026-12-14",
+      "lag_days": 2,
       "covers": [
         "投机净多头水平",
         "多空驱动分解",
@@ -408,7 +408,7 @@
           "weight": "primary",
           "check": "净多头变化由多头加仓还是空头回补驱动",
           "status": "ok",
-          "lag_days": 8,
+          "lag_days": 2,
           "caveat": null
         },
         {
@@ -476,7 +476,7 @@
           "weight": "supporting",
           "check": "是否有大量资金集中在近月",
           "status": "ok",
-          "lag_days": 8,
+          "lag_days": 2,
           "caveat": null
         }
       ],
@@ -551,11 +551,6 @@
         "desc": "裂解价差 (3-2-1, 汽油, 柴油)"
       },
       {
-        "source": "cftc_positioning",
-        "lag": 8,
-        "desc": "CFTC 投机持仓"
-      },
-      {
         "source": "financial",
         "lag": 132,
         "desc": "金融条件 (DXY/OVX/实际利率)"
@@ -572,7 +567,7 @@
       "us_inventory": 138,
       "us_demand": 138,
       "crack_spread": 135,
-      "cftc_positioning": 8,
+      "cftc_positioning": 2,
       "financial": 132,
       "maritime": 0,
       "polymarket": 0,
@@ -701,5 +696,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T06:56:45.774316"
+  "generated_at": "2026-12-16T22:08:11.255741"
 }
