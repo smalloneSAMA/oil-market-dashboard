@@ -20387,6 +20387,10 @@
     {
       "date": "2026-12-15",
       "value": 76.86
+    },
+    {
+      "date": "2026-12-16",
+      "value": 76.5
     }
   ],
   "brent": [
@@ -40777,6 +40781,10 @@
     {
       "date": "2026-12-15",
       "value": 82.43
+    },
+    {
+      "date": "2026-12-16",
+      "value": 82.35
     }
   ],
   "spread": [
@@ -60871,7 +60879,11 @@
     {
       "date": "2026-12-15",
       "value": -5.57
+    },
+    {
+      "date": "2026-12-16",
+      "value": -5.85
     }
   ],
-  "_source_note": "FRED + EIA + Yahoo Finance realtime. Last realtime merge: 2026-12-15T11:18:30"
+  "_source_note": "FRED + EIA + Yahoo Finance realtime. Last realtime merge: 2026-12-16T06:56:44"
 }
