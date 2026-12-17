@@ -4,10 +4,10 @@
     {
       "ticker": "FRO",
       "label": "Frontline (VLCC 原油)",
-      "price": 43.22,
-      "change_5d": -9.7,
-      "change_1m": -0.3,
-      "change_6m": 24.5,
+      "price": 45.15,
+      "change_5d": 0.9,
+      "change_1m": 4.5,
+      "change_6m": 30.1,
       "history": [
         {
           "date": "2026-06-17",
@@ -118,10 +118,10 @@
     {
       "ticker": "STNG",
       "label": "Scorpio Tankers (成品油)",
-      "price": 73.73,
-      "change_5d": -8.7,
-      "change_1m": -9.9,
-      "change_6m": -4.1,
+      "price": 76.4,
+      "change_5d": -1.0,
+      "change_1m": -5.3,
+      "change_6m": -0.6,
       "history": [
         {
           "date": "2026-06-17",
@@ -232,10 +232,10 @@
     {
       "ticker": "INSW",
       "label": "Intl Seaways (原油+成品油)",
-      "price": 93.89,
-      "change_5d": -10.4,
-      "change_1m": -3.6,
-      "change_6m": 27.0,
+      "price": 98.61,
+      "change_5d": 2.1,
+      "change_1m": 4.0,
+      "change_6m": 33.3,
       "history": [
         {
           "date": "2026-06-17",
@@ -346,10 +346,10 @@
     {
       "ticker": "DHT",
       "label": "DHT Holdings (VLCC 原油)",
-      "price": 20.5,
-      "change_5d": -9.2,
-      "change_1m": 2.3,
-      "change_6m": 29.4,
+      "price": 21.05,
+      "change_5d": -2.3,
+      "change_1m": 5.1,
+      "change_6m": 32.9,
       "history": [
         {
           "date": "2026-06-17",
@@ -464,5 +464,5 @@
       "message": "✅ 主要石油航运要道通行正常"
     }
   ],
-  "updated": "2026-12-16T22:08:08Z"
+  "updated": "2026-12-17T18:54:58Z"
 }
