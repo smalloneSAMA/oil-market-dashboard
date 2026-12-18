@@ -4,15 +4,11 @@
       "name": "Frontline (VLCC)",
       "segment": "crude",
       "weight": 0.3,
-      "price": 45.15,
-      "change_5d_pct": 0.9,
-      "change_20d_pct": 5.8,
-      "volume_spike_pct": -3.1,
+      "price": 47.4,
+      "change_5d_pct": 14.1,
+      "change_20d_pct": 9.9,
+      "volume_spike_pct": -5.3,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 42.64
-        },
         {
           "date": "2026-11-06",
           "close": 43.32
@@ -127,7 +123,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 45.15
+          "close": 45.09
+        },
+        {
+          "date": "2026-12-18",
+          "close": 47.4
         }
       ]
     },
@@ -135,15 +135,11 @@
       "name": "DHT Holdings (VLCC)",
       "segment": "crude",
       "weight": 0.2,
-      "price": 21.05,
-      "change_5d_pct": -2.3,
-      "change_20d_pct": 4.9,
-      "volume_spike_pct": 0.5,
+      "price": 22.1,
+      "change_5d_pct": 10.5,
+      "change_20d_pct": 9.8,
+      "volume_spike_pct": -7.0,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 19.1
-        },
         {
           "date": "2026-11-06",
           "close": 19.29
@@ -258,7 +254,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 21.05
+          "close": 20.99
+        },
+        {
+          "date": "2026-12-18",
+          "close": 22.1
         }
       ]
     },
@@ -266,15 +266,11 @@
       "name": "Intl Seaways",
       "segment": "mixed",
       "weight": 0.2,
-      "price": 98.61,
-      "change_5d_pct": 2.1,
-      "change_20d_pct": 6.1,
-      "volume_spike_pct": 22.7,
+      "price": 102.99,
+      "change_5d_pct": 11.5,
+      "change_20d_pct": 11.2,
+      "volume_spike_pct": 8.2,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 90.13
-        },
         {
           "date": "2026-11-06",
           "close": 93.52
@@ -389,7 +385,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 98.61
+          "close": 98.03
+        },
+        {
+          "date": "2026-12-18",
+          "close": 102.99
         }
       ]
     },
@@ -397,15 +397,11 @@
       "name": "Scorpio Tankers",
       "segment": "product",
       "weight": 0.2,
-      "price": 76.4,
-      "change_5d_pct": -1.0,
-      "change_20d_pct": -3.2,
-      "volume_spike_pct": 32.6,
+      "price": 78.96,
+      "change_5d_pct": 9.0,
+      "change_20d_pct": 1.2,
+      "volume_spike_pct": -0.5,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 80.01
-        },
         {
           "date": "2026-11-06",
           "close": 80.03
@@ -520,7 +516,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 76.4
+          "close": 76.15
+        },
+        {
+          "date": "2026-12-18",
+          "close": 78.96
         }
       ]
     },
@@ -528,15 +528,11 @@
       "name": "Breakwave Dry Bulk",
       "segment": "dry_bulk",
       "weight": 0.1,
-      "price": 14.42,
-      "change_5d_pct": 5.5,
-      "change_20d_pct": 16.0,
-      "volume_spike_pct": -78.4,
+      "price": 14.35,
+      "change_5d_pct": 4.7,
+      "change_20d_pct": 18.4,
+      "volume_spike_pct": -68.1,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 13.02
-        },
         {
           "date": "2026-11-06",
           "close": 13.24
@@ -651,7 +647,11 @@
         },
         {
           "date": "2026-12-17",
-          "close": 14.42
+          "close": 14.43
+        },
+        {
+          "date": "2026-12-18",
+          "close": 14.35
         }
       ]
     }
@@ -661,7 +661,7 @@
   },
   "cross_validation": {
     "hormuz_tanker_wow": 0,
-    "crude_tanker_stock_5d": 0.3,
+    "crude_tanker_stock_5d": 12.3,
     "interpretation": "航运正常波动范围",
     "portwatch_confirmed": true
   },
@@ -675,5 +675,5 @@
     "level": "high",
     "issues": []
   },
-  "updated": "2026-12-17T18:54:59Z"
+  "updated": "2026-12-18T18:44:09Z"
 }
