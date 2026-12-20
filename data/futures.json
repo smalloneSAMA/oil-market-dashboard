@@ -1,13 +1,6 @@
 {
   "curve": [
     {
-      "month": "2027-01",
-      "label": "Jan 2027",
-      "ticker": "CLF27.NYM",
-      "price": 81.25,
-      "date": "2026-12-18"
-    },
-    {
       "month": "2027-02",
       "label": "Feb 2027",
       "ticker": "CLG27.NYM",
@@ -83,10 +76,17 @@
       "ticker": "CLZ27.NYM",
       "price": 70.46,
       "date": "2026-12-18"
+    },
+    {
+      "month": "2028-01",
+      "label": "Jan 2028",
+      "ticker": "CLF28.NYM",
+      "price": 69.74,
+      "date": "2026-12-18"
     }
   ],
-  "m1_m2_spread": 0.56,
-  "m1_m6_spread": 4.55,
+  "m1_m2_spread": 0.78,
+  "m1_m6_spread": 5.18,
   "structure": "backwardation",
   "spread_history": [
     {
@@ -1992,5 +1992,5 @@
       "m2": 81.28
     }
   ],
-  "updated": "2026-12-19T18:12:00.898482"
+  "updated": "2026-12-20T18:14:14.314157"
 }
