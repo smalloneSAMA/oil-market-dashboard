@@ -4,15 +4,11 @@
       "name": "Frontline (VLCC)",
       "segment": "crude",
       "weight": 0.3,
-      "price": 54.24,
-      "change_5d_pct": 7.5,
-      "change_20d_pct": 15.1,
-      "volume_spike_pct": -27.1,
+      "price": 54.23,
+      "change_5d_pct": 7.0,
+      "change_20d_pct": 16.4,
+      "volume_spike_pct": -26.1,
       "history": [
-        {
-          "date": "2026-11-16",
-          "close": 43.34
-        },
         {
           "date": "2026-11-17",
           "close": 43.23
@@ -127,7 +123,11 @@
         },
         {
           "date": "2026-12-29",
-          "close": 54.24
+          "close": 54.23
+        },
+        {
+          "date": "2026-12-30",
+          "close": 54.23
         }
       ]
     },
@@ -135,15 +135,11 @@
       "name": "DHT Holdings (VLCC)",
       "segment": "crude",
       "weight": 0.2,
-      "price": 25.41,
-      "change_5d_pct": 8.2,
-      "change_20d_pct": 14.3,
-      "volume_spike_pct": -25.5,
+      "price": 25.3,
+      "change_5d_pct": 7.3,
+      "change_20d_pct": 12.2,
+      "volume_spike_pct": -28.3,
       "history": [
-        {
-          "date": "2026-11-16",
-          "close": 20.05
-        },
         {
           "date": "2026-11-17",
           "close": 20.03
@@ -258,7 +254,11 @@
         },
         {
           "date": "2026-12-29",
-          "close": 25.41
+          "close": 25.42
+        },
+        {
+          "date": "2026-12-30",
+          "close": 25.3
         }
       ]
     },
@@ -266,15 +266,11 @@
       "name": "Intl Seaways",
       "segment": "mixed",
       "weight": 0.2,
-      "price": 118.14,
-      "change_5d_pct": 10.2,
-      "change_20d_pct": 16.6,
-      "volume_spike_pct": -34.3,
+      "price": 116.15,
+      "change_5d_pct": 6.7,
+      "change_20d_pct": 14.7,
+      "volume_spike_pct": -42.3,
       "history": [
-        {
-          "date": "2026-11-16",
-          "close": 97.43
-        },
         {
           "date": "2026-11-17",
           "close": 94.81
@@ -390,6 +386,10 @@
         {
           "date": "2026-12-29",
           "close": 118.14
+        },
+        {
+          "date": "2026-12-30",
+          "close": 116.15
         }
       ]
     },
@@ -397,15 +397,11 @@
       "name": "Scorpio Tankers",
       "segment": "product",
       "weight": 0.2,
-      "price": 84.76,
-      "change_5d_pct": 5.7,
-      "change_20d_pct": 4.7,
-      "volume_spike_pct": -42.5,
+      "price": 84.02,
+      "change_5d_pct": 3.7,
+      "change_20d_pct": 4.9,
+      "volume_spike_pct": -53.3,
       "history": [
-        {
-          "date": "2026-11-16",
-          "close": 81.85
-        },
         {
           "date": "2026-11-17",
           "close": 80.69
@@ -520,7 +516,11 @@
         },
         {
           "date": "2026-12-29",
-          "close": 84.76
+          "close": 84.79
+        },
+        {
+          "date": "2026-12-30",
+          "close": 84.02
         }
       ]
     },
@@ -528,15 +528,11 @@
       "name": "Breakwave Dry Bulk",
       "segment": "dry_bulk",
       "weight": 0.1,
-      "price": 15.46,
-      "change_5d_pct": 4.1,
-      "change_20d_pct": 17.9,
-      "volume_spike_pct": -41.6,
+      "price": 15.67,
+      "change_5d_pct": 5.7,
+      "change_20d_pct": 17.4,
+      "volume_spike_pct": -36.3,
       "history": [
-        {
-          "date": "2026-11-16",
-          "close": 12.6
-        },
         {
           "date": "2026-11-17",
           "close": 12.86
@@ -651,7 +647,11 @@
         },
         {
           "date": "2026-12-29",
-          "close": 15.46
+          "close": 15.4
+        },
+        {
+          "date": "2026-12-30",
+          "close": 15.67
         }
       ]
     }
@@ -661,7 +661,7 @@
   },
   "cross_validation": {
     "hormuz_tanker_wow": 0,
-    "crude_tanker_stock_5d": 8.5,
+    "crude_tanker_stock_5d": 7.0,
     "interpretation": "航运正常波动范围",
     "portwatch_confirmed": true
   },
@@ -675,5 +675,5 @@
     "level": "high",
     "issues": []
   },
-  "updated": "2026-12-29T21:08:01Z"
+  "updated": "2026-12-30T20:38:43Z"
 }
