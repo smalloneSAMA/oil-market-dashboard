@@ -13,7 +13,7 @@
     "signal": "bearish",
     "label": "Contango*",
     "source": "wti_brent_proxy",
-    "wti_brent_spread": -8.04,
+    "wti_brent_spread": -9.46,
     "note": "使用 WTI-Brent 跨品种价差近似（无期货数据时回退）"
   },
   "demand": {
@@ -120,7 +120,7 @@
     "spr_low": true,
     "spr_4w_change": -14680.0,
     "spr_trend": "releasing",
-    "current_wti": 76.35,
+    "current_wti": 80.7,
     "detail": "当前无明显触发 SPR 释放的条件。",
     "release_likelihood": "low",
     "max_release_days": 69.0,
@@ -150,7 +150,7 @@
     ]
   },
   "price_freshness": {
-    "spot_date": "2026-12-30",
+    "spot_date": "2026-12-31",
     "temporal_risk": "low"
   },
   "score_summary": {
